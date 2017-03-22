@@ -1,6 +1,6 @@
-# Audit Trail
+## Audit Trail
 
-## Background
+### Background
 
 Imagine that we capture the census information at the "ABC shelter" on March 1, 2017. We capture the census information about 8pm, 10pm, midnight, and 2am.   We come up with the following numbers; 20, 22, 24, 25.
 
@@ -12,7 +12,7 @@ This is where software development gets fun.   But we have to deal with this.   
  
 then we could reproduce the report the mayor has.  We could explain why the new reports look different. 
 
-## Links
+### Links
 
 https://martinfowler.com/eaaDev/timeNarrative.html
 
